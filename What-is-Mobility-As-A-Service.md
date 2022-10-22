@@ -1,0 +1,3 @@
+MaaS is a revolutionary solution for organizations of all sizes and industries. It provides users with flexible options to travel within their organization, whether they are looking at one specific trip or if it's more about how often you commute each week - whatever works best! The service strives towards giving people the most value possible while also offering cheaper modes than individual car ownership; not only will this help save money but there won't be any adverse impacts on our environment either since everything happens online through an app-based platform so nothing gets dirty during expeditions outside buildings.
+
+Click [here](https://en.wikipedia.org/wiki/Mobility_as_a_service) to learn more
