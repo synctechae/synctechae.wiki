@@ -1,0 +1,1 @@
+Sync Tech is a tech company that combines innovative minds with deep experience in various fields to deliver world-class solutions for governments and enterprises. 
