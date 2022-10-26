@@ -1,0 +1,3 @@
+SaaS is considered to be part of cloud computing, along with infrastructure as a service (IaaS), platform as a service (PaaS), desktop as a service (DaaS), managed software as a service (MSaaS), mobile backend as a service (MBaaS), data center as a service (DCaaS), integration platform as a service (iPaaS), and information technology management as a service (ITMaaS).
+
+Click [here](https://en.wikipedia.org/wiki/Software_as_a_service) to learn more
